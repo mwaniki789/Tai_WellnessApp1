@@ -1,0 +1,125 @@
+<resources>
+    <string name="app_name">Tai_WellnessApp1</string>
+
+    <string name="recipe">
+        Healthy Recipes\n\n1.
+    Fruit salad\nA mix of fresh fruits like bananas,apples and oranges.\n\n2.
+    Grilled chicken\nlow-fa grilled chicken served with vegetables.\n\n3.
+    Vegetable stir fry\nCarrots,broccoli and pepper cooked lightly.\n\n4.
+    Oatmeal Breakfast\nOats with milk and fruits.\n\n5.
+    Avocado Toast\nwhole grain bread topped with avocado.\n\n6.
+    Boiled Eggs\nRich in protein and easy to prepare.\n\n7.
+    Smoothie Bowl\nBlended fruits with yogurt and nuts.\n\n8.
+    Brown Rice and Beans\nHealthy and full of fiber.\n\n9.
+    Baked Fish\nFish baked with lemon and spices.\n\n10.
+    Greek yogurt with honey \nGood for digestion and very nutritious.
+    </string>
+
+    <string name="nutrition_advice">
+        Nutrition Advice\n\n1.
+
+
+1. Eat mostly whole foods.\n\n1.
+2. Stay hydrated.\n\n2.
+3. Don’t skip meals.\n\n3.
+4. Include protein in your meals.\n\n4.
+5. Limit junk food.\n\n5.
+6. Eat mindfully.\n\n6.
+7. Choose healthy fats.\n\n7.
+8. Control portion sizes.\n\n8.
+9. Eat a balanced plate.\n\n9.
+10. Be consistent, not perfect.\n\n10
+
+    </string>
+
+    <string name="meditation">
+        Meditation\n\n1.
+    Fruit salad\nA mix of fresh fruits like bananas,apples and oranges.\n\n2.
+    Grilled chicken\nlow-fa grilled chicken served with vegetables.\n\n3.
+    Vegetable stir fry\nCarrots,broccoli and pepper cooked lightly.\n\n4.
+    Oatmeal Breakfast\nOats with milk and fruits.\n\n5.
+    Avocado Toast\nwhole grain bread topped with avocado.\n\n6.
+    Boiled Eggs\nRich in protein and easy to prepare.\n\n7.
+    Smoothie Bowl\nBlended fruits with yogurt and nuts.\n\n8.
+    Brown Rice and Beans\nHealthy and full of fiber.\n\n9.
+    Baked Fish\nFish baked with lemon and spices.\n\n10.
+    Greek yogurt with honey \nGood for digestion and very nutritious.
+    </string>
+
+    <string name="progress">
+
+        Eat mostly whole foods.\n\n1.
+ Stay hydrated.\n\n2.
+ Don’t skip meals.\n\n3.
+ Include protein in your meals.\n\n4.
+ Limit junk food.\n\n5.
+ Eat mindfully.\n\n6.
+ Choose healthy fats.\n\n7.
+ Control portion sizes.\n\n8.
+ Eat a balanced plate.\n\n9.
+ Be consistent, not perfect.\n\n10
+
+    </string>
+
+    <string name="motivation">
+        Motivation\n\n1.
+    Fruit salad\nA mix of fresh fruits like bananas,apples and oranges.\n\n2.
+    Grilled chicken\nlow-fa grilled chicken served with vegetables.\n\n3.
+    Vegetable stir fry\nCarrots,broccoli and pepper cooked lightly.\n\n4.
+    Oatmeal Breakfast\nOats with milk and fruits.\n\n5.
+    Avocado Toast\nwhole grain bread topped with avocado.\n\n6.
+    Boiled Eggs\nRich in protein and easy to prepare.\n\n7.
+    Smoothie Bowl\nBlended fruits with yogurt and nuts.\n\n8.
+    Brown Rice and Beans\nHealthy and full of fiber.\n\n9.
+    Baked Fish\nFish baked with lemon and spices.\n\n10.
+    Greek yogurt with honey \nGood for digestion and very nutritious.
+    </string>
+
+    <string name="hydration">
+
+        Eat mostly whole foods.\n\n1.
+ Stay hydrated.\n\n2.
+ Don’t skip meals.\n\n3.
+ Include protein in your meals.\n\n4.
+ Limit junk food.\n\n5.
+ Eat mindfully.\n\n6.
+ Choose healthy fats.\n\n7.
+ Control portion sizes.\n\n8.
+ Eat a balanced plate.\n\n9.
+ Be consistent, not perfect.\n\n10
+
+    </string>
+
+    <string name="exercise">
+        Exercise\n\n1.
+    Fruit salad\nA mix of fresh fruits like bananas,apples and oranges.\n\n2.
+    Grilled chicken\nlow-fa grilled chicken served with vegetables.\n\n3.
+    Vegetable stir fry\nCarrots,broccoli and pepper cooked lightly.\n\n4.
+    Oatmeal Breakfast\nOats with milk and fruits.\n\n5.
+    Avocado Toast\nwhole grain bread topped with avocado.\n\n6.
+    Boiled Eggs\nRich in protein and easy to prepare.\n\n7.
+    Smoothie Bowl\nBlended fruits with yogurt and nuts.\n\n8.
+    Brown Rice and Beans\nHealthy and full of fiber.\n\n9.
+    Baked Fish\nFish baked with lemon and spices.\n\n10.
+    Greek yogurt with honey \nGood for digestion and very nutritious.
+    </string>
+
+    <string name="goals">
+
+        Eat mostly whole foods.\n\n1.
+ Stay hydrated.\n\n2.
+ Don’t skip meals.\n\n3.
+ Include protein in your meals.\n\n4.
+ Limit junk food.\n\n5.
+ Eat mindfully.\n\n6.
+ Choose healthy fats.\n\n7.
+ Control portion sizes.\n\n8.
+ Eat a balanced plate.\n\n9.
+ Be consistent, not perfect.\n\n10
+
+    </string>
+
+
+
+
+</resources>
